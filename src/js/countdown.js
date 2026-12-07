@@ -18,9 +18,9 @@ function formatNumber(number, isDays = false) {
 
 /**
  * Инициализирует и запускает обратный отсчет до даты свадьбы.
- * @param {string} targetDate - Дата, до которой ведется обратный отсчет в формате "YYYY-MM-DD HH:MM:SS".
+ * @param {string} targetDate - Дата окончания отсчета в формате ISO 8601.
  */
-export function initCountdown(targetDate = "2026-08-22 17:00:00") {
+export function initCountdown(targetDate = "2038-01-19T03:14:07Z") {
     const targetTime = new Date(targetDate).getTime();
 
     const spanDays = document.getElementById("days");
